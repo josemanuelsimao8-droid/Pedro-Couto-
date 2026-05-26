@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Solicitar Serviço — PEDRO COUTO</title>
+<meta name="description" content="Peça o seu orçamento gratuito. Resposta direta via WhatsApp." />
+<link rel="icon" href="images/logo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<div class="loader"><div class="loader-ring"></div><div class="loader-text">Dinâmica</div></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand"><img src="images/logo.jpg" alt="PEDRO COUTO" /><div class="brand-text"><span>PEDRO</span><span>COUTO</span></div></a>
+    <nav class="menu">
+      <a href="index.html">Início</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="solicitar.html" class="active">Solicitar</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="solicitar.html" class="nav-cta">Orçamento</a>
+    </nav>
+    <button class="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container reveal">
+    <div class="breadcrumb">Início / Solicitar Serviço</div>
+    <h1>Peça o seu <span style="background:linear-gradient(135deg,#fff,#f5d97a,#d4af37);-webkit-background-clip:text;background-clip:text;color:transparent">orçamento</span></h1>
+    <p>Preencha o formulário e enviamos a sua mensagem diretamente para o nosso WhatsApp.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:60px">
+  <div class="container">
+    <form id="quoteForm" class="form-wrap reveal" novalidate>
+      <div class="form-grid">
+        <div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" type="text" maxlength="100" required placeholder="O seu nome" /></div>
+        <div class="field"><label for="telefone">Telefone *</label><input id="telefone" name="telefone" type="tel" maxlength="30" required placeholder="+351 ..." /></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" maxlength="120" placeholder="exemplo@email.com" /></div>
+        <div class="field">
+          <label for="tipo">Tipo de Serviço *</label>
+          <select id="tipo" name="tipo" required>
+            <option value="">Selecione...</option>
+            <option>Construção Civil</option>
+            <option>Reformas</option>
+            <option>Pintura</option>
+            <option>Acabamentos</option>
+            <option>Instalações Elétricas</option>
+            <option>Canalização</option>
+            <option>Pavimentação</option>
+            <option>Projetos Arquitetónicos</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field full"><label for="descricao">Descrição do Projeto *</label><textarea id="descricao" name="descricao" maxlength="1000" required placeholder="Conte-nos sobre o seu projeto..."></textarea></div>
+      </div>
+      <div style="margin-top:28px;display:flex;justify-content:center">
+        <button type="submit" class="btn btn-primary">Enviar via WhatsApp →</button>
+      </div>
+      <div class="form-msg"></div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot">
+        <a href="index.html" class="brand"><img src="images/logo.jpg" alt="PEDRO COUTO" /><div class="brand-text"><span>PEDRO</span><span>COUTO</span></div></a>
+        <p style="margin-top:18px;max-width:320px">Construindo o futuro com qualidade e inovação.</p>
+      </div>
+      <div class="foot"><h4>Navegar</h4><ul><li><a href="index.html">Início</a></li><li><a href="servicos.html">Serviços</a></li><li><a href="solicitar.html">Solicitar</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="foot"><h4>Serviços</h4><ul><li><a href="servicos.html">Construção</a></li><li><a href="servicos.html">Reformas</a></li><li><a href="servicos.html">Pintura</a></li><li><a href="servicos.html">Elétrica</a></li></ul></div>
+      <div class="foot"><h4>Contacto</h4><p>📞 <a href="tel:+351913054037">+351 913 054 037</a></p><p>✉ <a href="mailto:geral@pedrocouto.pt">geral@pedrocouto.pt</a></p><p>📍 Portugal</p></div>
+    </div>
+    <div class="copy">© <span id="year"></span> PEDRO COUTO. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+  <a class="wa-float" href="https://wa.me/351913054037" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="#ffffff" aria-hidden="true"><path d="M380.9 97.1C339 55.2 286.9 32 232.2 32 104.5 32 0 136.5 0 264.2 0 357.4 57.1 433.3 138.4 466.5L104.6 512 153 505.1C225.1 538.8 306.8 538.1 375 494.2 455.6 445.8 512 355.2 512 263.2 512 157.7 424.9 69.5
+
+</body>
+</html>
